@@ -39,9 +39,8 @@ echo Html::tag('div', 'My content'); // <div>My content</div>
 ```
 
 **$attrbutes** _(string|array)_
-Parse the HTML attributes to put in label, support url
+Parse the HTML attributes to put in label, you can use query string or associative array.
 
-The tag attributes, you can use query string or associative array  
 ```php
 echo Html::tag('div', 'My content', 'id=id&class=class-name&data-attr=custom-attr');
 echo Html::tag('div', 'My content', ['id' => 'id', 'class' => 'class-name', 'data-attr' => 'custom-attr']);
