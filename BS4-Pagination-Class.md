@@ -6,7 +6,8 @@
 use SourceFramework\Vendor\Bootstrap4\Pagination;
 
 // Default use
-$paginate_links = Pagination::get_paginate_links();
+$args           = [];
+$paginate_links = Pagination::get_paginate_links( $args );
 if ( $paginate_links ) {
   ?>
   <nav aria-label="Page navigation example">
@@ -20,7 +21,9 @@ if ( $paginate_links ) {
 ## Parameters
 **$args** _(array)_
 
-Same parameters of WordPress function [paginate_links](https://developer.wordpress.org/reference/functions/paginate_links/) with exception of the `type` parameter that is override to `array`.
+The same parameters as the WordPress function [paginate_links](https://developer.wordpress.org/reference/functions/paginate_links/), with the exception of the `type` parameter that is ignored.
+
+Read more about Bootstrap 4.x Pagination component [here](http://getbootstrap.com/docs/4.1/components/pagination/).
 
 ## Changelog
 Version | Description
