@@ -1,6 +1,6 @@
 # Html class
 
-## How to Use
+## How to use
 ```php
 // Aliasing/Importing namespace
 use SourceFramework\Template\Html;
