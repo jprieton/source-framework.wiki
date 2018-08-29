@@ -11,9 +11,7 @@ $paginate_links = Pagination::get_paginate_links( $args );
 if ( $paginate_links ) {
   ?>
   <nav aria-label="Page navigation example">
-    <ul class="pagination">
-      <?php echo $paginate_links ?>
-    </ul>
+    <?php echo $paginate_links ?>
   </nav>
   <?php
 }
